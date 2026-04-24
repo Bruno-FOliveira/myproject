@@ -1,0 +1,183 @@
+{
+  "name": "Evaluation",
+  "type": "object",
+  "properties": {
+    "patient_name": {
+      "type": "string",
+      "description": "Nome do paciente"
+    },
+    "patient_age": {
+      "type": "number",
+      "description": "Idade do paciente"
+    },
+    "patient_sex": {
+      "type": "string",
+      "enum": [
+        "masculino",
+        "feminino"
+      ],
+      "description": "Sexo do paciente"
+    },
+    "patient_weight": {
+      "type": "number",
+      "description": "Peso em kg"
+    },
+    "patient_height": {
+      "type": "number",
+      "description": "Altura em cm"
+    },
+    "surgery_type": {
+      "type": "string",
+      "description": "Tipo de cirurgia proposta"
+    },
+    "surgery_risk": {
+      "type": "string",
+      "enum": [
+        "baixo",
+        "intermediario",
+        "alto"
+      ],
+      "description": "Risco intr\u00ednseco da cirurgia"
+    },
+    "surgery_urgency": {
+      "type": "string",
+      "enum": [
+        "eletiva",
+        "urgencia",
+        "emergencia"
+      ],
+      "description": "Urg\u00eancia da cirurgia"
+    },
+    "anesthesia_type": {
+      "type": "string",
+      "enum": [
+        "geral",
+        "neuraxial",
+        "regional",
+        "local",
+        "sedacao"
+      ],
+      "description": "Tipo de anestesia prevista"
+    },
+    "estimated_duration_hours": {
+      "type": "number",
+      "description": "Dura\u00e7\u00e3o estimada da cirurgia em horas"
+    },
+    "bleeding_risk": {
+      "type": "string",
+      "enum": [
+        "baixo",
+        "alto"
+      ],
+      "description": "Risco de sangramento do procedimento"
+    },
+    "comorbidities": {
+      "type": "object",
+      "description": "Comorbidades do paciente"
+    },
+    "other_comorbidities": {
+      "type": "string",
+      "description": "Outras comorbidades n\u00e3o listadas"
+    },
+    "allergies": {
+      "type": "string",
+      "description": "Alergias do paciente"
+    },
+    "medications": {
+      "type": "string",
+      "description": "Medicamentos de uso cont\u00ednuo"
+    },
+    "previous_medications": {
+      "type": "string",
+      "description": "Medicamentos pr\u00e9vios relevantes"
+    },
+    "anamnesis": {
+      "type": "string",
+      "description": "Anamnese perioperat\u00f3ria"
+    },
+    "physical_exam": {
+      "type": "string",
+      "description": "Exame f\u00edsico"
+    },
+    "physical_exam_alerts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Achados de alerta no exame f\u00edsico"
+    },
+    "lab_values": {
+      "type": "object",
+      "description": "Valores laboratoriais"
+    },
+    "ecg_result": {
+      "type": "string",
+      "description": "Resultado/laudo do ECG"
+    },
+    "ecg_prohibitive": {
+      "type": "boolean",
+      "description": "ECG com achado proibitivo"
+    },
+    "xray_result": {
+      "type": "string",
+      "description": "Resultado/laudo do Rx de t\u00f3rax"
+    },
+    "xray_prohibitive": {
+      "type": "boolean",
+      "description": "Rx com achado proibitivo"
+    },
+    "other_exams": {
+      "type": "string",
+      "description": "Outros exames complementares"
+    },
+    "functional_capacity_met": {
+      "type": "number",
+      "description": "Capacidade funcional em METs"
+    },
+    "scores": {
+      "type": "object",
+      "description": "Scores calculados"
+    },
+    "overall_risk": {
+      "type": "string",
+      "enum": [
+        "baixo",
+        "intermediario",
+        "alto",
+        "muito_alto"
+      ],
+      "description": "Risco global estimado"
+    },
+    "recommendation": {
+      "type": "string",
+      "description": "Parecer final"
+    },
+    "recommendations_detail": {
+      "type": "string",
+      "description": "Recomenda\u00e7\u00f5es detalhadas"
+    },
+    "full_report": {
+      "type": "string",
+      "description": "Parecer completo para c\u00f3pia"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "em_andamento",
+        "concluida"
+      ],
+      "default": "em_andamento"
+    },
+    "requesting_service": {
+      "type": "string",
+      "description": "Servi\u00e7o solicitante"
+    },
+    "evaluator_name": {
+      "type": "string",
+      "description": "Nome do residente avaliador"
+    }
+  },
+  "required": [
+    "patient_name"
+  ]
+}
